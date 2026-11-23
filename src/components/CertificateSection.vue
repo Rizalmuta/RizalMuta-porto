@@ -6,7 +6,6 @@
         <div class="section-line"></div>
       </div>
 
-      <!-- Filter Tabs -->
       <div class="cert-filters fade-in">
         <button
           v-for="cat in categories"
@@ -19,7 +18,6 @@
         </button>
       </div>
 
-      <!-- Grid -->
       <transition-group name="cert-list" tag="div" class="cert-grid">
         <div
           v-for="cert in filteredCerts"
@@ -49,13 +47,11 @@
         </div>
       </transition-group>
 
-      <!-- Empty state -->
       <div class="cert-empty" v-if="filteredCerts.length === 0">
         <span>No certificates found in this category.</span>
       </div>
     </div>
 
-    <!-- Modal -->
     <transition name="fade">
       <div class="modal-overlay" v-if="selectedCert" @click.self="closeModal">
         <div class="modal-content">
@@ -198,7 +194,6 @@ export default {
   border-radius: 2px;
 }
 
-/* Filters */
 .cert-filters {
   display: flex;
   justify-content: center;
@@ -232,14 +227,12 @@ export default {
   border-color: var(--text-primary);
 }
 
-/* Grid */
 .cert-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
   gap: 30px;
 }
 
-/* Card */
 .cert-card {
   background: var(--bg-secondary);
   border-radius: 16px;
@@ -310,7 +303,6 @@ export default {
   transform: scale(1.05);
 }
 
-/* Info */
 .cert-info {
   padding: 24px;
   flex: 1;
@@ -339,7 +331,6 @@ export default {
   line-height: 1.4;
 }
 
-/* Modal */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -428,7 +419,6 @@ export default {
   border-color: var(--text-primary);
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .cert-grid {
     grid-template-columns: 1fr;

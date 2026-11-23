@@ -24,7 +24,6 @@
       </div>
     </div>
 
-    <!-- Scroll Indicator -->
     <div class="scroll-indicator fade-in delay-3">
       <span class="mouse">
         <span class="wheel"></span>
@@ -59,7 +58,7 @@ export default {
   justify-content: center;
   position: relative;
   overflow: hidden;
-  padding-top: 60px; /* Offset for navbar */
+  padding-top: 60px;
 }
 
 .home::before {
@@ -175,7 +174,6 @@ export default {
   transform: translateY(2px);
 }
 
-/* Scroll Indicator */
 .scroll-indicator {
   position: absolute;
   bottom: 40px;
@@ -194,7 +192,7 @@ export default {
 }
 
 .mouse {
-  width: 26px;
+  width: 25px;
   height: 40px;
   border: 2px solid var(--text-secondary);
   border-radius: 20px;
@@ -207,7 +205,7 @@ export default {
   background: var(--text-secondary);
   border-radius: 2px;
   position: absolute;
-  top: 6px;
+  top: px;
   left: 50%;
   transform: translateX(-50%);
   animation: scrollWheel 1.5s infinite;
@@ -231,7 +229,6 @@ export default {
   }
 }
 
-/* Animations */
 .delay-1 {
   animation-delay: 0.2s;
 }

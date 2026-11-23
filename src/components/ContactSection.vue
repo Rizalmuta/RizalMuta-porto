@@ -6,7 +6,6 @@
         <div class="section-line"></div>
       </div>
 
-      <!-- Contact Info Only -->
       <div class="contact-info slide-up">
         <h3 class="info-title">Clean design, smooth experience.</h3>
         <p class="info-desc">
@@ -51,10 +50,8 @@
       </div>
     </div>
 
-    <!-- Footer -->
     <footer class="footer">
       <div class="footer-inner">
-        <!-- Hadis Kesederhanaan -->
         <p
           class="hadith-arabic"
           dir="rtl"
@@ -126,7 +123,6 @@ export default {
   border-radius: 2px;
 }
 
-/* Contact Info */
 .contact-info {
   max-width: 600px;
   width: 100%;
@@ -196,7 +192,6 @@ export default {
   transform: translateY(-4px);
 }
 
-/* Footer */
 .footer {
   border-top: 1px solid var(--border);
   padding: 40px 0;
@@ -227,7 +222,6 @@ export default {
   opacity: 0.6;
 }
 
-/* Responsive */
 @media (max-width: 768px) {
   .contact-inner {
     padding: 0 24px 80px;

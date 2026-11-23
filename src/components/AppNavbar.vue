@@ -25,7 +25,6 @@
       </button>
     </div>
 
-    <!-- Mobile Dropdown -->
     <transition name="slide-down">
       <div class="mobile-menu" v-if="menuOpen">
         <a
@@ -70,7 +69,6 @@ export default {
     onScroll() {
       this.isScrolled = window.scrollY > 20;
 
-      // Highlight active section
       const sections = ['home', 'about', 'project', 'certificates', 'contact'];
       for (const id of [...sections].reverse()) {
         const el = document.getElementById(id);
@@ -131,7 +129,6 @@ export default {
   justify-content: space-between;
 }
 
-/* Logo */
 .logo {
   text-decoration: none;
   display: flex;
@@ -149,7 +146,6 @@ export default {
   color: var(--text-secondary);
 }
 
-/* Nav links */
 .nav-links {
   display: flex;
   gap: 40px;
@@ -193,7 +189,6 @@ export default {
   transform-origin: left;
 }
 
-/* Hamburger */
 .hamburger {
   display: none;
   flex-direction: column;
@@ -227,7 +222,6 @@ export default {
   transform: rotate(-45deg);
 }
 
-/* Mobile menu */
 .mobile-menu {
   position: absolute;
   top: 100%;
@@ -258,7 +252,6 @@ export default {
   padding-left: 50px;
 }
 
-/* Slide transition */
 .slide-down-enter-active,
 .slide-down-leave-active {
   transition: all 0.4s cubic-bezier(0.86, 0, 0.07, 1);

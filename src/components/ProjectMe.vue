@@ -1,7 +1,6 @@
 <template>
   <section class="portfolio-section" id="project">
     <div class="portfolio-inner">
-
       <div class="section-header">
         <h2 class="section-title">Selected Works</h2>
         <div class="section-line"></div>
@@ -16,7 +15,11 @@
             class="project-card"
           >
             <div class="card-image-wrapper">
-              <img :src="project.image" :alt="project.title" class="card-image" />
+              <img
+                :src="project.image"
+                :alt="project.title"
+                class="card-image"
+              />
               <div class="card-overlay">
                 <div class="overlay-actions">
                   <button class="action-btn" @click="viewDetails(project)">
@@ -27,7 +30,9 @@
             </div>
             <div class="card-content">
               <div class="card-tags">
-                <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
+                <span v-for="tag in project.tags" :key="tag" class="tag">{{
+                  tag
+                }}</span>
               </div>
               <h3 class="card-title">{{ project.title }}</h3>
               <p class="card-desc">{{ project.description }}</p>
@@ -45,7 +50,11 @@
             class="project-card mobile-card"
           >
             <div class="card-image-wrapper mobile-image-wrapper">
-              <img :src="project.image" :alt="project.title" class="card-image" />
+              <img
+                :src="project.image"
+                :alt="project.title"
+                class="card-image"
+              />
               <div class="card-overlay">
                 <div class="overlay-actions">
                   <button class="action-btn" @click="viewDetails(project)">
@@ -56,7 +65,9 @@
             </div>
             <div class="card-content">
               <div class="card-tags">
-                <span v-for="tag in project.tags" :key="tag" class="tag">{{ tag }}</span>
+                <span v-for="tag in project.tags" :key="tag" class="tag">{{
+                  tag
+                }}</span>
               </div>
               <h3 class="card-title">{{ project.title }}</h3>
               <p class="card-desc">{{ project.description }}</p>
@@ -64,7 +75,6 @@
           </div>
         </div>
       </div>
-
     </div>
   </section>
 </template>
@@ -79,7 +89,8 @@ export default {
           id: 1,
           category: "Web",
           title: "Fuel Purchases Website - School Project",
-          description: "A website for buying fuel with easy transactions and fuel price information.",
+          description:
+            "A website for buying fuel with easy transactions and fuel price information.",
           image: "/Assets/Bbm-web.jpg",
           tags: ["PHP", "OOP", "HTML", "CSS", "Bootstrap"],
         },
@@ -87,7 +98,8 @@ export default {
           id: 2,
           category: "Web",
           title: "Motorbike Rental website - School Project",
-          description: "An online motorbike rental website with booking and payment features.",
+          description:
+            "An online motorbike rental website with booking and payment features.",
           image: "/Assets/MotoRent.jpg",
           tags: ["PHP", "OOP", "HTML", "CSS", "Bootstrap", "Google Fonts"],
         },
@@ -95,7 +107,8 @@ export default {
           id: 3,
           category: "Web",
           title: "IndoJune cashier website - School Project",
-          description: "A cashier system for managing products, sales transactions, and reports.",
+          description:
+            "A cashier system for managing products, sales transactions, and reports.",
           image: "/Assets/kasir-app.jpg",
           tags: ["PHP", "Laravel", "Bootstrap", "CSS", "MySQL"],
         },
@@ -103,33 +116,36 @@ export default {
           id: 4,
           category: "Web",
           title: "Secure Coding Website - School Project",
-          description: "A website showcasing secure coding practices and best practices for web development.",
+          description:
+            "A website showcasing secure coding practices and best practices for web development.",
           image: "/Assets/SecureCoding.jpg",
-          tags: ["Laravel", "Database", "Boostrap","MySQL"],
+          tags: ["Laravel", "Database", "Boostrap", "MySQL"],
         },
 
-          {
+        {
           id: 5,
           category: "Web",
           title: "Haihai Website - Internship Project",
-          description: "Redesigned and implemented the sign-up page interface to improve visual appearance and user experience.",
+          description:
+            "Redesigned and implemented the sign-up page interface to improve visual appearance and user experience.",
           image: "/Assets/website-hai.jpg",
           tags: ["Laravel", "Figma", "database", "Ui/UX"],
         },
-        // Mobile Projects
         {
           id: 5,
           category: "Mobile",
           title: "Court Booking App - School Project",
-          description: "A mobile app for booking sports courts with a clean and modern design.",
+          description:
+            "A mobile app for booking sports courts with a clean and modern design.",
           image: "/Assets/Booking-mobile.jpg",
-          tags: ["Flutter", "Figma",],
+          tags: ["Flutter", "Figma"],
         },
         {
           id: 6,
           category: "Mobile",
           title: "Haihai Chat Box App - Internship Project",
-          description: "A chat application with modern design and smooth user experience.",
+          description:
+            "A chat application with modern design and smooth user experience.",
           image: "/Assets/haihai-mobile.jpg",
           tags: ["Flutter", "Figma", "API", "Postman", "Database", "Rest API"],
         },
@@ -137,7 +153,8 @@ export default {
           id: 7,
           category: "Mobile",
           title: "WCP Mobile App - Internship Project",
-          description: "A mobile app designed to help manage company operations efficiently.",
+          description:
+            "A mobile app designed to help manage company operations efficiently.",
           image: "/Assets/Wcp-mobile.jpg",
           tags: ["Flutter", "Figma", "API", "Postman", "Database", "Rest API"],
         },
@@ -146,7 +163,8 @@ export default {
           id: 8,
           category: "Mobile",
           title: "Yantek App - Internship Project",
-          description: "A vehicle monitoring app for tracking incoming and outgoing vehicles efficiently.",
+          description:
+            "A vehicle monitoring app for tracking incoming and outgoing vehicles efficiently.",
           image: "/Assets/yantek-mobile.jpg",
           tags: ["Flutter", "Figma", "API", "Database", "Rest API"],
         },
@@ -154,9 +172,10 @@ export default {
           id: 9,
           category: "Mobile",
           title: "School Guest Book App - School Project",
-          description: "A collaborative school guest book application to manage visitor entries.",
+          description:
+            "A collaborative school guest book application to manage visitor entries.",
           image: "/Assets/Guest-mobile.jpg",
-          tags: ["Flutter", "Figma",],
+          tags: ["Flutter", "Figma"],
         },
       ],
     };
@@ -212,7 +231,6 @@ export default {
   border-radius: 2px;
 }
 
-/* Category Title */
 .category-section {
   margin-bottom: 80px;
 }
@@ -226,19 +244,16 @@ export default {
   border-left: 4px solid var(--text-primary);
 }
 
-/* Grid */
 .projects-grid {
   display: grid;
   gap: 30px;
 }
 
-/* Web Grid & Mobile Grid - SAMA ukurannya */
 .web-grid,
 .mobile-grid {
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
 }
 
-/* Card Style Umum */
 .project-card {
   background: var(--bg-secondary);
   border-radius: 20px;
@@ -255,14 +270,12 @@ export default {
 
 .card-image-wrapper {
   position: relative;
-  width: 100%; /* diperbaiki dari 110% -> 100% agar tidak overflow */
-  padding-top: 70%; /* Landscape, dipakai untuk Web & Mobile */
+  width: 100%;
+  padding-top: 70%;
   overflow: hidden;
   background: var(--bg-tertiary);
 }
 
-/* mobile-image-wrapper sengaja dikosongkan / disamakan dengan .card-image-wrapper
-   supaya rasio gambar Mobile sama persis dengan Web (landscape 70%) */
 .mobile-image-wrapper {
   padding-top: 70%;
 }
@@ -330,7 +343,6 @@ export default {
   transform: scale(1.05);
 }
 
-/* Card Content */
 .card-content {
   padding: 24px;
 }
@@ -367,7 +379,6 @@ export default {
   color: var(--text-secondary);
 }
 
-/* ==================== RESPONSIVE ==================== */
 @media (max-width: 768px) {
   .portfolio-inner {
     padding: 0 20px;
@@ -397,11 +408,6 @@ export default {
   }
 }
 
-/* Catatan: override khusus desktop untuk mobile-image-wrapper
-   (padding-top: 108%) telah dihapus, karena Web & Mobile
-   sekarang menggunakan rasio yang sama (70%) di semua ukuran layar. */
-
-/* Vue Transition (opsional) */
 .project-list-enter-active,
 .project-list-leave-active {
   transition: all 0.4s ease;

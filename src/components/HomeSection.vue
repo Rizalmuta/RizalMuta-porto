@@ -24,12 +24,12 @@
       </div>
     </div>
 
-    <div class="scroll-indicator fade-in delay-3">
+    <!-- <div class="scroll-indicator fade-in delay-3">
       <span class="mouse">
         <span class="wheel"></span>
       </span>
       <span class="scroll-text">Scroll Down</span>
-    </div>
+    </div> -->
   </section>
 </template>
 
@@ -187,7 +187,7 @@ export default {
   transition: opacity 0.3s ease;
 }
 
-.scroll-indicator:hover {
+/* .scroll-indicator:hover {
   opacity: 1;
 }
 
@@ -205,7 +205,7 @@ export default {
   background: var(--text-secondary);
   border-radius: 2px;
   position: absolute;
-  top: px;
+  top: 1px;
   left: 50%;
   transform: translateX(-50%);
   animation: scrollWheel 1.5s infinite;
@@ -216,7 +216,7 @@ export default {
   color: var(--text-secondary);
   text-transform: uppercase;
   letter-spacing: 1px;
-}
+} */
 
 @keyframes scrollWheel {
   0% {

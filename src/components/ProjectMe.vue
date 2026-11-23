@@ -106,7 +106,7 @@ export default {
         {
           id: 3,
           category: "Web",
-          title: "IndoJune cashier website - School Project",
+          title: "cashier website - School Project",
           description:
             "A cashier system for managing products, sales transactions, and reports.",
           image: "/Assets/kasir-app.jpg",
